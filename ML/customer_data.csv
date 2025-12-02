@@ -1,0 +1,1001 @@
+Age,Income,City,Education,Purchased
+56,148778,Chicago,Master,1
+69,82292,Phoenix,Bachelor,0
+46,43833,LA,PhD,1
+32,24158,Houston,Master,1
+60,82680,Chicago,PhD,0
+25,40309,LA,Master,0
+78,26970,Chicago,Master,1
+38,92474,LA,Master,0
+56,106704,NYC,Master,0
+75,66540,Chicago,PhD,0
+36,40384,Houston,Master,0
+40,38017,Houston,Master,1
+28,95880,Phoenix,Bachelor,0
+28,125570,LA,High School,0
+41,28702,Chicago,High School,0
+70,20384,Phoenix,Bachelor,0
+53,20404,Chicago,Bachelor,0
+57,60943,LA,PhD,0
+41,67926,Houston,PhD,0
+20,49189,NYC,PhD,0
+39,32763,Houston,Bachelor,1
+70,38384,Phoenix,Bachelor,0
+19,80100,NYC,Master,1
+41,118142,Phoenix,PhD,0
+61,29860,LA,PhD,0
+47,124293,NYC,PhD,0
+55,100642,Phoenix,High School,0
+19,70612,LA,Master,1
+77,43574,Houston,PhD,0
+38,43524,LA,PhD,0
+50,89172,Chicago,PhD,1
+29,30916,LA,High School,1
+75,24809,LA,High School,0
+39,52201,Chicago,Bachelor,1
+78,73330,Phoenix,Master,1
+61,33456,Phoenix,Bachelor,1
+42,133748,LA,Master,0
+66,76397,Chicago,High School,0
+44,141288,Chicago,PhD,0
+76,58765,Houston,Bachelor,1
+59,54816,Phoenix,PhD,0
+45,65106,NYC,Bachelor,1
+77,73932,Phoenix,High School,0
+33,37100,Phoenix,High School,0
+32,77091,Houston,High School,1
+79,41949,NYC,Bachelor,0
+79,90080,Houston,Master,1
+64,57744,NYC,Bachelor,1
+79,65543,LA,Master,0
+68,128319,NYC,Bachelor,1
+61,112193,Houston,Bachelor,0
+72,56187,Phoenix,High School,0
+69,132734,NYC,PhD,1
+74,27239,NYC,PhD,0
+20,144454,Chicago,Master,1
+54,34489,Phoenix,PhD,0
+68,134937,LA,Bachelor,0
+24,78017,Houston,Bachelor,0
+38,81877,LA,High School,0
+26,63125,Phoenix,High School,0
+56,69922,NYC,PhD,1
+35,114074,NYC,Master,1
+21,52049,Phoenix,PhD,1
+42,57131,NYC,PhD,1
+77,62944,NYC,PhD,1
+31,135765,NYC,PhD,1
+67,93963,Houston,Bachelor,0
+75,126884,Houston,Master,0
+26,145917,Chicago,Bachelor,1
+43,44285,LA,Master,1
+70,57626,Phoenix,High School,0
+19,62808,Phoenix,PhD,0
+37,108464,Phoenix,Bachelor,0
+45,73871,Chicago,Master,1
+64,39198,Houston,High School,1
+77,39758,Chicago,High School,1
+24,35254,Phoenix,PhD,0
+61,64238,LA,Master,0
+78,21252,NYC,Bachelor,1
+25,59764,Houston,PhD,1
+64,97709,Houston,Bachelor,0
+52,57441,Chicago,High School,0
+31,112234,Houston,Bachelor,0
+34,73682,Phoenix,Bachelor,0
+53,79494,Phoenix,PhD,1
+67,101317,Chicago,Bachelor,0
+57,85215,Phoenix,PhD,0
+21,98587,LA,High School,0
+19,125185,Chicago,PhD,1
+79,26949,LA,PhD,1
+23,127825,NYC,Master,0
+71,75393,LA,Bachelor,0
+59,93553,NYC,High School,0
+21,26941,NYC,PhD,1
+71,45934,LA,High School,1
+46,43386,Chicago,Master,1
+35,145362,Phoenix,Bachelor,0
+43,81886,Phoenix,PhD,1
+61,95745,NYC,Bachelor,0
+51,103251,NYC,Master,0
+27,114456,Chicago,Master,0
+79,73413,Houston,High School,1
+53,76800,LA,PhD,0
+31,117239,NYC,High School,1
+48,62318,Phoenix,Master,1
+65,139803,Chicago,Bachelor,0
+32,90173,LA,High School,0
+25,90390,Chicago,High School,1
+31,72329,LA,Bachelor,0
+40,142418,LA,High School,1
+77,63088,NYC,Bachelor,0
+74,136868,Chicago,PhD,1
+79,123196,Chicago,Bachelor,1
+57,59811,Phoenix,PhD,1
+38,134825,Phoenix,Bachelor,1
+33,75479,NYC,Master,0
+62,105392,NYC,Master,0
+35,107369,Houston,PhD,1
+64,137520,Phoenix,PhD,1
+70,39963,LA,Master,0
+41,75123,Chicago,PhD,0
+43,145911,NYC,Bachelor,0
+42,122468,Chicago,Bachelor,0
+77,112705,Chicago,Master,0
+77,93477,Houston,High School,0
+77,34388,Phoenix,Bachelor,1
+62,25569,NYC,PhD,0
+58,89836,Chicago,High School,0
+46,124573,NYC,High School,1
+32,56586,LA,Bachelor,0
+62,147018,Houston,Bachelor,0
+18,32015,LA,High School,0
+42,65002,NYC,High School,0
+24,136594,NYC,Master,0
+26,26254,Phoenix,PhD,1
+41,37144,Chicago,Master,0
+18,44214,Chicago,Bachelor,1
+61,125654,LA,Master,1
+25,100719,Houston,Master,0
+41,91774,Chicago,Master,1
+28,26090,Phoenix,Master,0
+68,31637,LA,PhD,1
+34,42415,LA,PhD,1
+25,44071,Phoenix,High School,0
+52,78243,Houston,Bachelor,0
+52,130951,Phoenix,Master,0
+50,145827,Houston,High School,0
+76,128215,Phoenix,High School,0
+22,61240,Phoenix,High School,1
+59,146146,NYC,PhD,1
+56,103807,LA,Master,1
+75,121570,Phoenix,Master,1
+58,53434,Phoenix,Bachelor,1
+45,89724,Chicago,Master,1
+24,135359,LA,Master,1
+26,95697,Chicago,High School,0
+25,48732,LA,Bachelor,0
+29,141465,Chicago,Master,1
+51,31314,Phoenix,PhD,1
+50,43954,Phoenix,Master,0
+65,77108,NYC,High School,0
+72,107044,Chicago,PhD,0
+40,107505,Houston,High School,0
+79,131195,NYC,Master,1
+41,123081,Chicago,PhD,0
+54,56668,Chicago,Bachelor,1
+52,43061,NYC,Bachelor,1
+61,99252,Phoenix,PhD,1
+57,59749,Chicago,PhD,0
+39,149668,Phoenix,High School,0
+44,124680,NYC,PhD,1
+52,36907,Phoenix,High School,1
+18,38777,LA,Master,1
+52,113229,Houston,High School,0
+54,71745,Chicago,PhD,1
+64,128464,Houston,PhD,0
+31,148077,Phoenix,Master,1
+20,111865,Chicago,PhD,1
+18,132428,Phoenix,PhD,1
+22,101818,LA,Bachelor,0
+43,43624,NYC,Bachelor,0
+72,43321,Chicago,Master,1
+31,30488,LA,High School,0
+56,42574,LA,Bachelor,1
+44,25240,Chicago,High School,0
+26,63221,Phoenix,PhD,0
+32,30478,LA,Bachelor,0
+32,148055,Houston,Master,1
+43,75645,LA,Master,0
+59,130698,Phoenix,Master,0
+77,39262,Phoenix,Bachelor,1
+30,138831,Houston,High School,1
+68,72796,LA,PhD,1
+49,24432,Phoenix,High School,1
+56,115257,Chicago,High School,0
+66,84291,NYC,PhD,0
+69,99104,NYC,PhD,0
+78,79399,NYC,Bachelor,0
+49,147600,LA,Bachelor,0
+21,99714,Houston,Bachelor,1
+47,70428,Phoenix,Bachelor,0
+54,107731,Chicago,Bachelor,0
+40,145646,Chicago,PhD,0
+56,20302,LA,High School,1
+62,102558,NYC,Bachelor,1
+32,20055,LA,Bachelor,0
+60,131317,Houston,High School,1
+46,28717,Houston,Bachelor,1
+53,147449,Phoenix,High School,1
+30,48699,Phoenix,High School,1
+49,93686,Houston,PhD,1
+24,87661,Houston,Master,1
+76,64247,Houston,PhD,1
+68,134049,LA,Master,0
+39,36748,Houston,Master,0
+45,125113,Chicago,Master,1
+19,24621,NYC,Bachelor,0
+59,35034,Houston,PhD,0
+62,131927,NYC,Master,1
+79,147858,LA,High School,0
+74,25126,NYC,Bachelor,1
+70,25122,LA,PhD,1
+23,38030,Chicago,Master,1
+45,102838,LA,High School,0
+45,104717,LA,PhD,0
+61,75658,Phoenix,PhD,0
+61,58638,Houston,Bachelor,0
+37,87067,Houston,PhD,1
+47,126476,Chicago,Bachelor,1
+79,138033,Chicago,Master,0
+28,125977,Houston,Bachelor,1
+75,108869,Phoenix,High School,1
+72,125186,Houston,Bachelor,0
+45,54674,Phoenix,High School,1
+42,55854,Chicago,Bachelor,0
+56,66271,NYC,PhD,1
+79,93688,Chicago,Master,0
+50,58518,Chicago,High School,1
+18,131076,LA,Bachelor,1
+74,30267,LA,Bachelor,0
+44,110825,LA,Bachelor,0
+79,21062,LA,PhD,0
+74,136664,Phoenix,PhD,0
+69,70448,Houston,High School,1
+30,115462,NYC,High School,1
+58,26229,Chicago,PhD,0
+20,76793,Phoenix,High School,1
+56,134813,NYC,Master,0
+23,67915,Phoenix,Master,0
+25,24632,Phoenix,PhD,1
+44,124592,Chicago,High School,1
+26,23596,Houston,Bachelor,0
+79,129779,LA,Master,0
+54,26168,Houston,PhD,0
+50,128099,Chicago,High School,1
+68,27561,Chicago,PhD,1
+59,93794,Chicago,Bachelor,1
+61,102152,NYC,Master,1
+41,145036,Houston,PhD,0
+32,144049,Houston,PhD,0
+76,46734,Phoenix,PhD,0
+71,26371,Phoenix,Bachelor,0
+49,138894,Phoenix,PhD,0
+49,46069,Chicago,Bachelor,0
+41,99905,Houston,Bachelor,1
+58,32910,Chicago,Bachelor,1
+69,93479,NYC,Master,0
+66,97735,Phoenix,Master,0
+79,101264,Chicago,PhD,1
+66,43275,Chicago,PhD,1
+75,92274,NYC,Master,1
+69,101449,LA,High School,1
+29,120776,Houston,Master,0
+79,80004,LA,Bachelor,0
+56,82981,Phoenix,Master,0
+19,104659,Chicago,Bachelor,0
+20,74553,NYC,PhD,0
+66,68447,NYC,High School,1
+54,54529,Houston,PhD,0
+66,146394,LA,Bachelor,1
+73,95703,Houston,Bachelor,0
+34,96090,Chicago,Bachelor,0
+76,37260,Houston,High School,0
+66,132581,NYC,Master,0
+19,23812,NYC,PhD,0
+19,48024,Phoenix,PhD,1
+45,78656,Phoenix,Master,1
+71,136148,Chicago,PhD,1
+40,47285,LA,High School,0
+54,112436,Houston,PhD,0
+49,136421,Chicago,Bachelor,1
+50,21605,Phoenix,Master,0
+18,91158,Houston,High School,0
+36,92303,Phoenix,Master,1
+79,47139,Houston,High School,0
+19,97149,LA,Bachelor,1
+70,76138,Chicago,Master,0
+61,138205,Houston,PhD,1
+43,96125,NYC,High School,0
+49,33918,NYC,Master,0
+23,105655,Houston,PhD,1
+49,47446,Houston,Master,0
+72,144040,Houston,Master,0
+21,33046,NYC,Master,1
+72,149922,NYC,High School,0
+28,44818,Houston,PhD,1
+73,120894,Phoenix,Bachelor,0
+76,135751,Phoenix,High School,0
+34,24324,LA,High School,0
+55,96323,Chicago,High School,0
+41,29111,Phoenix,Bachelor,1
+22,58110,NYC,PhD,0
+69,36389,Phoenix,PhD,1
+51,142177,LA,PhD,0
+23,61427,LA,Master,0
+39,99579,Chicago,Master,0
+28,48746,Phoenix,Master,0
+65,142883,NYC,Bachelor,1
+33,107886,NYC,Master,1
+50,127141,Houston,Bachelor,1
+26,20117,NYC,PhD,1
+77,145808,Chicago,Master,0
+76,132221,Chicago,Master,1
+23,104471,NYC,High School,1
+33,132613,NYC,Bachelor,0
+46,33234,Houston,PhD,0
+20,149597,NYC,High School,0
+37,123864,Houston,High School,0
+77,73441,Houston,PhD,1
+76,20846,NYC,High School,1
+53,30954,LA,Bachelor,0
+36,99239,LA,Bachelor,0
+43,133689,Houston,Master,0
+20,66514,NYC,High School,1
+36,108236,LA,Master,1
+37,117579,NYC,High School,0
+49,148644,NYC,Bachelor,0
+24,26469,NYC,Bachelor,1
+69,50105,Phoenix,Bachelor,0
+58,62101,NYC,High School,0
+50,84323,Phoenix,Bachelor,1
+57,111922,Houston,High School,0
+56,78067,LA,Master,1
+35,69376,LA,High School,0
+57,65587,LA,Master,0
+18,56976,LA,High School,1
+28,124587,LA,Master,1
+45,147534,LA,Bachelor,0
+74,87584,LA,Master,1
+42,124537,Houston,Bachelor,0
+67,98477,NYC,Bachelor,0
+40,130911,Chicago,Master,1
+48,62533,Phoenix,High School,0
+47,21828,Chicago,High School,0
+59,21917,Chicago,PhD,1
+52,40618,NYC,High School,1
+24,52254,NYC,PhD,0
+77,125292,NYC,High School,1
+33,136714,LA,High School,1
+43,67362,Houston,Bachelor,1
+65,40128,LA,PhD,1
+74,143781,Houston,High School,0
+69,131281,Houston,PhD,0
+77,79383,Chicago,Bachelor,0
+66,85545,Chicago,Bachelor,1
+19,102180,Houston,PhD,1
+18,107958,Houston,Bachelor,1
+65,29865,LA,Master,1
+79,22219,LA,Master,1
+29,59809,Chicago,Bachelor,1
+22,136748,NYC,Master,1
+54,25287,Houston,High School,0
+49,146593,LA,PhD,0
+76,54387,Chicago,High School,1
+72,28512,LA,PhD,1
+26,21342,Houston,Bachelor,1
+58,83076,Houston,High School,0
+52,128872,Phoenix,Bachelor,0
+36,39216,NYC,Bachelor,1
+65,137512,Phoenix,PhD,1
+33,136682,Chicago,PhD,0
+20,113070,LA,PhD,0
+37,99767,Chicago,High School,0
+41,117829,Houston,Master,0
+71,46614,Phoenix,PhD,1
+73,56258,Phoenix,PhD,0
+50,113789,Phoenix,High School,0
+41,62078,Chicago,PhD,1
+69,126288,Houston,High School,0
+28,103524,LA,Bachelor,0
+66,116573,LA,PhD,0
+25,32219,Chicago,PhD,1
+53,20235,Phoenix,Bachelor,0
+55,62929,NYC,Bachelor,1
+57,147309,Chicago,Bachelor,1
+37,87444,Chicago,PhD,0
+79,28567,Houston,Master,0
+52,121834,LA,Master,0
+65,90792,Chicago,Master,0
+79,85441,Chicago,PhD,1
+42,104555,Phoenix,Bachelor,0
+52,93698,Phoenix,PhD,0
+42,144450,NYC,Bachelor,0
+46,137248,Houston,PhD,1
+35,25415,NYC,PhD,0
+63,56159,Phoenix,Bachelor,0
+35,63925,LA,Master,1
+19,146523,Phoenix,Bachelor,1
+71,25951,Houston,High School,0
+52,107388,Phoenix,High School,0
+33,28007,Houston,Bachelor,0
+78,146730,Houston,PhD,0
+58,61832,Houston,High School,0
+53,78596,Houston,High School,1
+50,141101,Houston,PhD,1
+21,50523,LA,PhD,0
+50,108861,NYC,Master,0
+31,144194,Chicago,PhD,1
+38,106740,NYC,Bachelor,0
+65,35524,Houston,Bachelor,0
+37,149028,LA,Master,0
+73,39282,Phoenix,High School,0
+25,43930,LA,High School,0
+24,20077,Houston,PhD,1
+20,125881,LA,Bachelor,0
+34,145501,LA,High School,0
+50,40611,Houston,Master,0
+65,36984,LA,Master,1
+29,34060,Chicago,Bachelor,1
+76,102985,Chicago,Master,1
+68,104056,LA,Master,1
+39,145329,Phoenix,Bachelor,0
+72,63303,Houston,PhD,1
+39,79207,Chicago,PhD,0
+63,95046,Phoenix,Master,0
+47,49287,LA,PhD,1
+55,113709,Phoenix,PhD,1
+55,59711,NYC,Master,1
+62,31954,Chicago,PhD,1
+68,93340,LA,Master,1
+71,92101,Houston,High School,0
+25,91520,LA,Bachelor,1
+44,107062,Houston,Bachelor,1
+44,122974,LA,PhD,1
+51,38574,Phoenix,PhD,0
+38,29184,Phoenix,PhD,1
+47,39096,Phoenix,Bachelor,0
+50,87728,NYC,High School,1
+45,54016,Houston,High School,1
+64,31246,Phoenix,Bachelor,0
+50,65558,NYC,High School,1
+22,138721,Houston,Bachelor,0
+77,38381,LA,High School,0
+78,147796,NYC,Master,0
+65,56455,Chicago,Master,1
+36,112263,NYC,Bachelor,1
+21,24018,NYC,High School,1
+52,31302,Houston,PhD,0
+66,87506,LA,High School,1
+34,61157,Chicago,Master,0
+61,74917,Phoenix,Master,1
+45,112738,Phoenix,High School,0
+47,116646,NYC,High School,0
+46,103122,Houston,PhD,0
+63,44519,Houston,PhD,1
+70,116809,Phoenix,High School,0
+23,107487,Chicago,High School,0
+52,76819,LA,High School,0
+77,100910,Chicago,High School,0
+58,140430,LA,Bachelor,0
+54,91324,Phoenix,High School,0
+41,25408,LA,PhD,1
+46,79379,Houston,Master,1
+66,45053,NYC,Bachelor,0
+63,29446,NYC,High School,1
+70,20922,Phoenix,Master,1
+48,118723,Houston,Bachelor,0
+52,71356,Chicago,Master,0
+77,30789,Houston,High School,0
+50,117720,NYC,High School,1
+69,86656,NYC,PhD,0
+78,64028,Houston,High School,1
+38,84484,Houston,High School,0
+49,52154,NYC,Bachelor,1
+40,102870,Chicago,PhD,0
+50,22336,Phoenix,Bachelor,0
+20,123677,Phoenix,Master,1
+35,87779,Houston,High School,1
+42,39029,Phoenix,Master,1
+59,79201,NYC,Bachelor,1
+48,52265,NYC,High School,1
+71,122916,Houston,High School,1
+75,132250,Houston,Bachelor,0
+20,136553,Houston,Bachelor,1
+57,63872,Chicago,Bachelor,0
+63,66197,Phoenix,Bachelor,0
+41,145733,Houston,Bachelor,1
+67,75180,LA,High School,0
+49,43710,LA,Bachelor,1
+64,49486,NYC,High School,1
+39,91907,Phoenix,High School,0
+40,148876,Houston,Bachelor,0
+19,91895,LA,Bachelor,1
+44,84435,Phoenix,PhD,1
+59,60631,NYC,High School,0
+19,149038,Chicago,Bachelor,0
+43,121532,Phoenix,Bachelor,0
+34,40103,Phoenix,Bachelor,0
+57,84772,Chicago,PhD,1
+50,146108,Phoenix,PhD,1
+26,34382,NYC,Master,1
+60,104291,NYC,High School,1
+71,121195,Chicago,Master,0
+65,23756,Houston,Bachelor,0
+56,40609,LA,PhD,1
+46,134074,Houston,PhD,1
+59,36478,Phoenix,Master,1
+72,120978,LA,PhD,1
+43,59666,Chicago,Bachelor,1
+52,95683,Chicago,PhD,1
+67,119097,LA,Master,1
+42,144714,NYC,Bachelor,1
+41,120420,LA,Master,1
+30,91315,Phoenix,PhD,0
+77,97834,NYC,Master,1
+75,146205,Chicago,Master,0
+24,34153,LA,High School,0
+74,129415,Houston,PhD,1
+53,96325,Houston,PhD,1
+62,129701,Phoenix,Master,0
+37,32999,Houston,High School,0
+18,75318,LA,PhD,1
+25,20814,LA,Bachelor,0
+63,135033,Houston,Master,1
+33,96077,LA,PhD,1
+31,110474,Phoenix,Bachelor,1
+29,22443,NYC,PhD,0
+68,95993,Phoenix,Bachelor,0
+40,95916,Phoenix,Master,1
+32,93319,LA,PhD,0
+45,145885,NYC,PhD,0
+51,129777,LA,High School,0
+19,37368,Chicago,Master,0
+49,35328,LA,Bachelor,0
+40,76942,LA,PhD,0
+39,111751,LA,PhD,0
+68,119131,NYC,Bachelor,1
+42,47306,LA,Master,0
+75,105451,NYC,High School,0
+79,59915,Houston,High School,0
+78,57219,Chicago,PhD,0
+39,100879,NYC,Bachelor,0
+75,131939,Houston,PhD,0
+75,84644,NYC,Bachelor,0
+39,80279,NYC,High School,0
+66,73028,Chicago,Master,1
+69,124263,Phoenix,Bachelor,0
+59,20126,Phoenix,High School,0
+23,72329,NYC,PhD,0
+32,47632,LA,Bachelor,0
+71,127099,Houston,Master,1
+60,85310,LA,PhD,1
+77,129945,LA,PhD,1
+54,75176,NYC,High School,1
+50,139797,NYC,Bachelor,1
+25,106066,NYC,PhD,1
+70,125500,NYC,Master,1
+77,146413,Phoenix,Bachelor,1
+61,64327,NYC,Master,1
+61,88904,Phoenix,PhD,1
+22,23797,Phoenix,Master,1
+56,67882,NYC,High School,1
+21,33718,Chicago,Master,1
+23,54560,Houston,Bachelor,1
+62,96589,LA,Master,1
+49,42116,Phoenix,Master,1
+69,56244,Houston,High School,0
+47,121721,Chicago,Master,1
+64,21645,LA,Master,0
+52,67523,LA,PhD,1
+72,144085,Phoenix,PhD,1
+57,137718,NYC,Bachelor,0
+69,39256,Chicago,PhD,1
+33,121376,Phoenix,PhD,0
+30,120158,Chicago,PhD,0
+67,73173,NYC,PhD,0
+77,57430,NYC,High School,1
+59,59282,Phoenix,PhD,1
+47,139719,NYC,High School,1
+36,83374,Houston,High School,0
+34,88244,LA,PhD,0
+73,31694,Phoenix,Master,1
+36,76264,Chicago,High School,1
+45,95060,Houston,Master,1
+75,117416,Phoenix,Master,1
+72,77545,NYC,PhD,1
+43,138195,NYC,Bachelor,0
+54,59224,NYC,PhD,0
+43,122516,NYC,Bachelor,0
+70,117945,Chicago,Bachelor,1
+79,33224,Houston,PhD,0
+40,60738,LA,PhD,0
+26,45150,Chicago,Bachelor,0
+29,83731,Chicago,PhD,0
+70,69688,LA,Bachelor,0
+18,119929,LA,Master,1
+75,128618,NYC,PhD,0
+75,93509,Chicago,Master,1
+18,28577,Phoenix,High School,1
+64,28070,LA,Master,1
+51,146161,LA,Master,1
+49,28666,Houston,Bachelor,1
+79,77761,Phoenix,Master,0
+71,141178,Phoenix,PhD,0
+65,56368,LA,Bachelor,1
+42,26783,NYC,High School,1
+57,131530,Houston,PhD,1
+62,61914,Phoenix,High School,0
+70,90507,LA,Master,1
+18,147738,Phoenix,PhD,0
+33,99026,Houston,PhD,1
+78,135893,Houston,High School,0
+56,131255,Chicago,PhD,1
+22,130616,LA,PhD,0
+39,87526,Houston,PhD,1
+46,90835,Chicago,Master,0
+72,65765,Chicago,High School,0
+20,39956,Phoenix,PhD,0
+29,107895,Phoenix,Bachelor,0
+43,66240,Chicago,Bachelor,0
+33,141008,Phoenix,Bachelor,0
+68,57148,Houston,Bachelor,0
+54,114270,NYC,Master,1
+39,147978,Houston,PhD,1
+74,24757,Chicago,High School,1
+46,39097,Chicago,PhD,1
+31,30395,Houston,Master,1
+45,36241,Phoenix,Bachelor,0
+22,123892,Phoenix,Master,0
+64,47696,Chicago,PhD,0
+66,135654,LA,High School,0
+47,90480,Phoenix,Master,0
+63,66163,Houston,High School,1
+79,39816,Phoenix,Master,1
+69,69840,Houston,High School,1
+22,122547,Chicago,High School,1
+29,72853,Phoenix,Bachelor,0
+33,44917,Houston,High School,0
+43,116731,Chicago,Bachelor,0
+43,41566,LA,PhD,1
+65,95452,Houston,PhD,0
+38,82823,LA,Bachelor,1
+56,141392,LA,Bachelor,0
+53,40806,NYC,Master,0
+50,95520,Phoenix,Master,1
+79,21759,Houston,Master,0
+47,146092,LA,PhD,0
+54,61949,NYC,Master,1
+40,112374,Chicago,High School,0
+75,22482,Houston,High School,1
+27,44442,LA,Master,0
+71,53719,Phoenix,High School,0
+22,78066,NYC,PhD,0
+53,113501,LA,High School,0
+51,22079,Phoenix,PhD,0
+69,22717,LA,Bachelor,0
+48,79676,Houston,Bachelor,0
+27,47952,Houston,Bachelor,0
+75,106444,Houston,Bachelor,1
+36,62460,NYC,High School,1
+75,110397,Houston,Master,0
+49,92847,Phoenix,High School,0
+18,113607,LA,PhD,1
+73,109106,Chicago,High School,0
+22,38449,Phoenix,High School,0
+62,53536,Phoenix,PhD,1
+21,84077,Houston,Bachelor,0
+33,58258,NYC,Bachelor,0
+41,68302,LA,Bachelor,1
+33,145937,NYC,Master,0
+72,48865,LA,PhD,0
+19,26645,LA,PhD,1
+66,139771,NYC,High School,0
+45,58000,Phoenix,Master,1
+49,46737,LA,Bachelor,0
+44,31485,NYC,Master,0
+37,58565,LA,PhD,1
+41,45522,Chicago,PhD,1
+29,139614,Phoenix,High School,0
+67,85155,Houston,High School,1
+52,75168,LA,PhD,1
+77,72487,Chicago,Bachelor,0
+50,149948,Houston,Bachelor,0
+50,32342,Houston,Master,0
+78,60806,LA,PhD,1
+68,68770,NYC,PhD,1
+60,98623,LA,Bachelor,1
+54,123177,Chicago,Bachelor,1
+29,119785,Houston,PhD,0
+20,95629,LA,High School,1
+18,140993,NYC,PhD,0
+50,72603,LA,PhD,1
+57,146944,Phoenix,Bachelor,0
+27,132726,NYC,Bachelor,0
+60,101974,Chicago,High School,0
+61,125947,Houston,High School,1
+46,46399,LA,Master,0
+30,148177,NYC,PhD,0
+29,105382,Phoenix,Bachelor,1
+48,101244,NYC,High School,0
+63,129575,Phoenix,Master,1
+19,135520,Chicago,Master,1
+78,130904,Houston,Bachelor,0
+68,96534,Chicago,Bachelor,0
+67,75106,LA,Master,1
+52,132599,NYC,High School,0
+40,50678,Phoenix,Master,1
+34,96218,Phoenix,PhD,1
+43,83230,NYC,PhD,1
+25,134684,NYC,Bachelor,0
+46,94055,LA,High School,1
+43,76373,Chicago,High School,0
+27,51480,Phoenix,PhD,0
+43,105230,LA,Master,0
+79,88836,Chicago,Bachelor,0
+51,92258,LA,Master,1
+68,59986,Phoenix,Master,0
+58,44160,NYC,Master,1
+24,105595,NYC,High School,1
+21,121358,Chicago,PhD,0
+75,99111,Houston,High School,1
+70,84929,Chicago,PhD,1
+67,93506,Houston,Bachelor,0
+62,54911,LA,Bachelor,1
+28,107127,LA,Master,1
+46,51821,Phoenix,PhD,1
+73,95039,Houston,PhD,1
+53,80535,Phoenix,PhD,0
+42,133453,NYC,Master,1
+38,104458,Houston,Master,1
+78,32175,Chicago,Bachelor,1
+74,139235,NYC,High School,1
+53,74771,NYC,PhD,0
+27,126660,Chicago,PhD,1
+54,147157,NYC,High School,0
+26,141300,Houston,PhD,1
+41,106925,Phoenix,Master,0
+52,133374,NYC,Master,0
+66,86358,Houston,PhD,0
+52,37327,LA,Master,0
+65,67057,Houston,Master,0
+53,26150,Phoenix,PhD,1
+35,24425,Houston,Bachelor,1
+66,143654,Chicago,High School,1
+56,36032,Phoenix,Master,0
+49,22198,LA,Bachelor,1
+41,80500,Chicago,Master,0
+40,73394,Houston,Master,0
+79,40079,Phoenix,High School,1
+49,56220,LA,Master,1
+54,61874,Chicago,High School,0
+29,33859,LA,High School,0
+66,70460,Houston,High School,1
+72,51419,LA,Bachelor,1
+30,138865,NYC,PhD,1
+40,28705,Chicago,Bachelor,1
+42,62880,LA,PhD,0
+52,149838,Houston,PhD,1
+58,43236,Houston,High School,1
+47,107955,LA,Master,1
+34,105514,Houston,High School,0
+66,123145,Phoenix,Master,0
+79,35358,Phoenix,PhD,0
+37,119713,Phoenix,High School,0
+65,114914,NYC,Master,1
+42,122870,LA,Bachelor,0
+39,96918,NYC,Master,1
+30,139179,Houston,High School,1
+76,136243,NYC,Bachelor,1
+36,34596,Houston,Master,1
+66,53572,Houston,Master,0
+53,98757,Chicago,Master,0
+29,21279,Phoenix,Master,0
+78,83197,Houston,Master,1
+58,131496,Chicago,Bachelor,1
+36,82516,Phoenix,PhD,1
+29,27083,Houston,Bachelor,1
+26,140674,Houston,Bachelor,1
+24,140307,NYC,Bachelor,0
+45,146457,NYC,PhD,1
+31,129397,Phoenix,High School,0
+48,37771,Houston,PhD,1
+69,49975,LA,Bachelor,1
+36,65648,NYC,Master,0
+75,145641,Phoenix,Master,0
+64,68285,Houston,Bachelor,1
+33,39063,Houston,Master,1
+70,87642,LA,Bachelor,1
+22,110093,Phoenix,Master,1
+52,134390,Houston,PhD,0
+29,106143,NYC,High School,1
+42,57599,LA,High School,0
+69,71920,Phoenix,PhD,1
+76,48529,LA,PhD,0
+38,55954,NYC,Bachelor,0
+53,47856,Phoenix,Bachelor,1
+70,22573,LA,Bachelor,0
+40,98344,Chicago,Master,1
+33,55367,NYC,Bachelor,0
+74,122337,NYC,PhD,1
+56,126732,NYC,High School,0
+62,119608,Chicago,Master,1
+70,80774,Chicago,Bachelor,1
+59,43752,Houston,Master,0
+75,75029,LA,Master,0
+56,37685,Houston,Bachelor,0
+31,71693,LA,Master,0
+48,136739,Chicago,High School,1
+75,75961,Chicago,PhD,0
+22,126937,Houston,PhD,1
+52,144956,Phoenix,High School,0
+40,96908,Houston,Master,1
+46,145537,LA,Bachelor,1
+60,146678,Houston,Master,1
+28,94532,NYC,High School,1
+35,101994,LA,Master,0
+64,76133,LA,PhD,0
+29,117425,Phoenix,Master,1
+26,145055,Chicago,High School,0
+27,81268,LA,PhD,0
+75,112201,Chicago,Master,1
+61,58243,Houston,Master,0
+34,77384,NYC,PhD,0
+78,51653,Phoenix,Bachelor,0
+55,46657,Chicago,PhD,1
+24,59952,LA,Bachelor,0
+63,42180,Chicago,High School,1
+30,117432,LA,High School,0
+57,141829,Chicago,PhD,0
+59,148377,LA,PhD,0
+26,98411,Houston,High School,1
+67,21622,LA,Bachelor,1
+44,68756,LA,High School,0
+75,60809,NYC,PhD,1
+19,36725,LA,High School,0
+22,81396,NYC,PhD,1
+46,71226,Phoenix,PhD,1
+54,126296,NYC,High School,0
+55,101182,Houston,Bachelor,0
+36,102565,NYC,Master,0
+25,49402,Phoenix,High School,0
+65,24263,Houston,Master,1
+62,143489,Chicago,High School,1
+18,116523,Chicago,Master,1
+39,66828,NYC,Bachelor,0
+69,140824,NYC,Bachelor,0
+34,67924,Phoenix,High School,1
+24,94182,Phoenix,PhD,0
+42,113065,LA,Master,1
+62,79052,Phoenix,PhD,1
+21,31664,LA,PhD,1
+53,55737,Houston,PhD,1
+23,121332,NYC,Bachelor,1
+77,109563,Houston,High School,0
+48,49373,Phoenix,High School,0
+36,137369,Houston,Bachelor,0
+78,56397,Houston,Bachelor,1
+61,148575,Houston,High School,1
+71,106145,Phoenix,PhD,1
+56,121371,Houston,Master,1
+44,58709,LA,Master,0
+27,136074,Phoenix,Master,0
+43,81120,Houston,PhD,1
+36,39250,Phoenix,High School,1
+56,41172,Chicago,Bachelor,1
+79,31555,LA,High School,0
+20,107410,Houston,PhD,0
+62,98617,Chicago,Bachelor,0
+30,73276,Chicago,PhD,1
+67,77492,Phoenix,Master,1
+45,73002,Chicago,Master,0
+79,140103,LA,PhD,1
+75,144938,LA,Bachelor,0
+37,109599,NYC,Bachelor,1
+45,92355,LA,High School,0
+25,111248,Chicago,Master,1
+78,44762,LA,High School,0
+58,31046,Phoenix,High School,0
+56,116999,NYC,PhD,0
+18,144130,Chicago,PhD,0
+20,136021,NYC,High School,0
+30,48769,Chicago,Master,0
+45,73302,Phoenix,PhD,1
+79,43150,NYC,High School,1
+74,88247,Houston,High School,1
+77,24853,Chicago,High School,0
+66,114613,Houston,High School,0
+42,140900,NYC,High School,1
+73,109399,Houston,High School,0
+50,41792,Houston,PhD,0
+55,79129,NYC,Master,0
+70,126019,Phoenix,High School,0
+23,94478,Houston,Bachelor,0
+75,133811,Houston,PhD,1
+61,134130,Phoenix,PhD,1
+62,87298,Houston,High School,1
+49,51987,Houston,PhD,1
+62,35850,Houston,High School,1
+78,32112,LA,Master,0
+64,141789,Phoenix,Master,0
+38,44058,Houston,PhD,0
+33,65420,Phoenix,PhD,0
+71,58890,Chicago,Bachelor,1
+38,86017,Chicago,PhD,1
+28,67304,Houston,Bachelor,1
+77,52921,Phoenix,Master,0
+54,125921,Phoenix,Master,1
+53,21524,Phoenix,High School,0
+52,120424,LA,Master,1
+36,35048,Chicago,Bachelor,1
+37,55111,Phoenix,PhD,0
+74,57904,Phoenix,High School,0
+35,74912,LA,Bachelor,1
+64,54008,LA,PhD,1
+58,20060,Phoenix,High School,0
+66,94666,NYC,Master,1
+31,103559,Phoenix,Bachelor,1
+32,75337,Phoenix,PhD,0
+48,130616,LA,High School,1
+18,33350,LA,High School,0
+70,44354,Phoenix,Master,1
+71,65186,Phoenix,PhD,0
+71,48145,Phoenix,Master,1
+20,54020,LA,Master,0
+33,106123,Phoenix,PhD,1
+40,126667,Phoenix,PhD,0
+74,95186,Houston,PhD,1
+28,105469,NYC,Bachelor,1
+29,40581,Chicago,PhD,1
+27,108929,NYC,High School,1
+49,43051,Houston,Master,1
+33,71474,Chicago,Bachelor,1
+25,111748,Phoenix,PhD,1
+55,145995,Houston,Bachelor,1
+29,134618,Phoenix,PhD,1
+41,89626,LA,Bachelor,0
+45,26960,Houston,Master,0
+70,55772,LA,Master,1
+25,41520,Houston,High School,0
+75,69481,Houston,High School,1
+45,56408,LA,PhD,1
+53,114006,Chicago,Master,0
+43,148496,NYC,Bachelor,1
+25,77134,Phoenix,Bachelor,1
+75,40491,Houston,Bachelor,0
+77,21341,Phoenix,High School,0
+67,64623,LA,Bachelor,1
+45,110327,Phoenix,High School,0
+45,20338,LA,High School,0
+54,91431,Phoenix,PhD,1
+58,32254,NYC,Bachelor,0
+53,71860,NYC,Bachelor,0
+44,31344,NYC,Master,1
+71,21750,NYC,PhD,0
+34,74756,NYC,Master,0
+26,87957,NYC,PhD,1
+50,125423,LA,Bachelor,1
+70,78053,Houston,High School,1
+37,90855,Phoenix,High School,0
+30,35896,NYC,High School,1
+45,75761,LA,High School,1
+65,82552,LA,High School,0
+46,140075,LA,Master,1
+30,97454,Houston,PhD,1
+63,146522,Phoenix,Bachelor,1
+52,138681,Houston,Master,1
+78,110600,Chicago,PhD,0
+23,142732,LA,High School,1
+35,132153,Chicago,PhD,1
+68,142926,NYC,PhD,0
+22,47935,NYC,High School,1
+64,57641,Houston,High School,0
+42,49711,Phoenix,High School,0
+19,90342,Chicago,Bachelor,0
+27,126896,Phoenix,High School,1
+73,32182,Houston,Bachelor,0
+47,107833,NYC,High School,0
+67,76276,Phoenix,Bachelor,0
+76,39541,Phoenix,PhD,1
+62,114457,NYC,Master,1
+22,102310,Chicago,PhD,1
+72,64813,NYC,PhD,1
+73,57198,Phoenix,High School,1
+50,28820,Chicago,Bachelor,1
+71,44070,Chicago,Master,1
+18,89768,NYC,High School,0
+35,31122,Phoenix,High School,0
+49,100559,Houston,High School,0
+64,93543,Phoenix,PhD,0
+66,103441,LA,Bachelor,1
